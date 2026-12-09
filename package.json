@@ -1,0 +1,1 @@
+{"name":"devfood-urk24cs1214","private":true,"scripts":{"dev":"docker compose up --build"},"workspaces":["backend","frontend"]}
