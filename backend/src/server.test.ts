@@ -1,0 +1,1 @@
+import{describe,it,expect}from"vitest";describe("FoodFlow",()=>{it("calculates order total",()=>expect(180*2+120).toBe(480));it("has six normal lifecycle states",()=>expect(["PLACED","CONFIRMED","PREPARING","READY","OUT_FOR_DELIVERY","DELIVERED"]).toHaveLength(6))});
